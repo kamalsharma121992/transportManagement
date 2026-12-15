@@ -22,6 +22,7 @@ import { PageHeader } from '@/components/page-header';
 import { ActiveFiltersBar } from '@/components/active-filters-bar';
 import { MonthlyStickyNotes } from '@/components/monthly-sticky-notes';
 import { MultiSelectFilter } from '@/components/multi-select-filter';
+import { VehicleInfoButton } from '@/components/vehicle-info-dialog';
 import { formatMultiFilterLabel } from '@/lib/filter-helpers';
 import { useDebouncedValue } from '@/hooks/use-debounced-value';
 import { readMonthParam, splitQueryList, useFilterQuery } from '@/hooks/use-filter-query';
@@ -512,6 +513,7 @@ export default function Dashboard() {
         hasActiveFilters={hasActiveFilters}
         onClearFilters={clearFilters}
         clearFiltersLabel="Reset filters"
+        primaryAction={<VehicleInfoButton />}
       />
 
       {loading ? (
