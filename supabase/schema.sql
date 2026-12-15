@@ -30,9 +30,12 @@ CREATE TABLE IF NOT EXISTS vehicles (
   model TEXT,
   capacity_tons DECIMAL(10,2),
   chassis_number TEXT,
+  engine_number TEXT,
   insurance_expiry DATE,
   permit_expiry DATE,
   puc_expiry DATE,
+  fitness_expiry DATE,
+  tax_expiry DATE,
   created_at TIMESTAMPTZ DEFAULT NOW()
 );
 

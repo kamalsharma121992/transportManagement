@@ -28,9 +28,12 @@ export type Vehicle = {
   model: string | null;
   capacity_tons: number | null;
   chassis_number: string | null;
+  engine_number?: string | null;
   insurance_expiry: string | null;
   permit_expiry: string | null;
   puc_expiry: string | null;
+  fitness_expiry?: string | null;
+  tax_expiry?: string | null;
 };
 
 export type Route = {

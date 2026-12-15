@@ -6,6 +6,7 @@ export const BACKUP_TABLES = [
   'partners',
   'drivers',
   'vehicles',
+  'vehicle_documents',
   'routes',
   'trips',
   'credit_cards',

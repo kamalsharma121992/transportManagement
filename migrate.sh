@@ -72,6 +72,9 @@ MIGRATIONS=(
   "supabase/driver_payroll.sql"
   "supabase/dashboard_stats.sql"
   "supabase/reports.sql"
+  "supabase/vehicle_documents.sql"
+  "supabase/vehicle_documents_chassis_engine.sql"
+  "supabase/vehicle_fitness_tax_expiry.sql"
 )
 
 is_forbidden_file() {
