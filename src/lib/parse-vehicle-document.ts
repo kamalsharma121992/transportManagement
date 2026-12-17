@@ -208,10 +208,14 @@ async function ocrOnce(file: File): Promise<string> {
 
 function looksLikeCheckpost(text: string): boolean {
   return (
-    /Checkpost\s+Tax\s+e-?Receipt/i.test(text)
-    || /GOVERNMENT\s+OF\s+GUJARAT/i.test(text)
+    /Check\s*Post\s+Tax\s+e-?Receipt/i.test(text)
+    || /Checkpost\s+Tax\s+e-?Receipt/i.test(text)
+    || /GOVERNMENT\s+OF\s+(?:GUJARAT|RAJASTHAN|HARYANA|PUNJAB)/i.test(text)
+    || /Check\s*Post\s*Name/i.test(text)
     || /Checkpost\s+Name/i.test(text)
+    || /CheckPost\s+V\d/i.test(text)
     || /\bGJT\d{10,}\b/i.test(text)
+    || /\bRJR\d{10,}\b/i.test(text)
   );
 }
 
